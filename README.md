@@ -1,4 +1,4 @@
-# Hi, I'm Wasiqullah   
+# Hi, I'm Wasiq Erfan   
 ### Full-Stack Web Developer | Django Backend Developer | Aspiring Tech Founder
 
 I build fast, secure, and scalable web applications.  
